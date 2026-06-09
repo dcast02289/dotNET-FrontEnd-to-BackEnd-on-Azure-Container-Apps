@@ -7,7 +7,7 @@ on:
 env:
 
   # alphanumeric string under 14 characters
-  RESOURCE_GROUP_NAME: bradytest01
+  RESOURCE_GROUP_NAME: bradytest02
 
   # specify your preferred region
   REGION: westus
